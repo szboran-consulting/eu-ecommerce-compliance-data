@@ -2,6 +2,7 @@
 
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.szboran--consulting-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=boran-compliance-mcp)
 [![Glama MCP Server](https://glama.ai/mcp/servers/szboran-consulting/boran-compliance-mcp/badges/score.svg)](https://glama.ai/mcp/servers/szboran-consulting/boran-compliance-mcp)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24939959.svg)](https://doi.org/10.5281/zenodo.24939959)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 Structured, machine-readable **JSON & CSV open datasets** maintained by **[Boran Consulting](https://www.szboran.cn/en/tools/)** for cross-border e-commerce sellers, hardware exporters, compliance engineers, and AI agents.

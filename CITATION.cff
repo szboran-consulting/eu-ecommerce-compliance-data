@@ -2,7 +2,8 @@ cff-version: 1.2.0
 title: "EU & Global Cross-Border E-Commerce Compliance Open Datasets"
 message: "If you use these open compliance datasets (16-country VAT, 25-market Europe EPR, 2027 EU Battery Passport, 13 company hubs), please cite them using these metadata."
 type: dataset
-version: "1.0.0"
+version: "1.0.1"
+doi: 10.5281/zenodo.24939959
 date-released: "2026-12-07"
 license: MIT
 url: "https://www.szboran.cn/en/tools/benchmark/"
