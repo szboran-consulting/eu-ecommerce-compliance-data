@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "EU & Global Cross-Border E-Commerce Compliance Open Datasets"
+message: "If you use these open compliance datasets (16-country VAT, 25-market Europe EPR, 2027 EU Battery Passport, 13 company hubs), please cite them using these metadata."
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-07"
+license: MIT
+url: "https://www.szboran.cn/en/tools/benchmark/"
+repository-code: "https://github.com/szboran-consulting/eu-ecommerce-compliance-data"
+authors:
+  - name: "Boran Consulting"
+    website: "https://www.szboran.cn"
+keywords:
+  - open-data
+  - eu-vat
+  - eu-epr
+  - eu-battery-passport
+  - cross-border-ecommerce
+  - compliance-datasets
