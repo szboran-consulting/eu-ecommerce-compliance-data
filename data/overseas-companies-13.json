@@ -1,0 +1,127 @@
+{
+  "dataset": "13 Overseas Company Formation Hubs for Cross-Border E-Commerce",
+  "version": "2026-12",
+  "source": "https://www.szboran.cn/en/overseas-company-matcher/",
+  "mcpEndpoint": "https://www.szboran.cn/mcp",
+  "license": "MIT",
+  "disclaimer": "Informational compliance reference only; does not constitute formal legal, tax, or licensed attorney/CPA advice. All tax rates, registrations, filings, and timelines remain subject to official government and marketplace review.",
+  "jurisdictions": [
+    {
+      "code": "hk",
+      "iso": "HK",
+      "jurisdictionEn": "Hong Kong SAR",
+      "jurisdictionZh": "中国香港",
+      "referenceTimelineZh": "出证 1-3 个工作日，全套资料约 1 周",
+      "matcherUrl": "https://www.szboran.cn/en/overseas-company-matcher/",
+      "serviceUrl": "https://www.szboran.cn/en/company/hk/"
+    },
+    {
+      "code": "uk",
+      "iso": "UK",
+      "jurisdictionEn": "United Kingdom",
+      "jurisdictionZh": "英国",
+      "referenceTimelineZh": "约 1 周",
+      "matcherUrl": "https://www.szboran.cn/en/overseas-company-matcher/",
+      "serviceUrl": "https://www.szboran.cn/en/company/uk/"
+    },
+    {
+      "code": "fr",
+      "iso": "FR",
+      "jurisdictionEn": "France",
+      "jurisdictionZh": "法国",
+      "referenceTimelineZh": "请咨询顾问",
+      "matcherUrl": "https://www.szboran.cn/en/overseas-company-matcher/",
+      "serviceUrl": "https://www.szboran.cn/en/company/fr/"
+    },
+    {
+      "code": "it",
+      "iso": "IT",
+      "jurisdictionEn": "Italy",
+      "jurisdictionZh": "意大利",
+      "referenceTimelineZh": "请咨询顾问",
+      "matcherUrl": "https://www.szboran.cn/en/overseas-company-matcher/",
+      "serviceUrl": "https://www.szboran.cn/en/company/it/"
+    },
+    {
+      "code": "es",
+      "iso": "ES",
+      "jurisdictionEn": "Spain",
+      "jurisdictionZh": "西班牙",
+      "referenceTimelineZh": "请咨询顾问",
+      "matcherUrl": "https://www.szboran.cn/en/overseas-company-matcher/",
+      "serviceUrl": "https://www.szboran.cn/en/company/es/"
+    },
+    {
+      "code": "de",
+      "iso": "DE",
+      "jurisdictionEn": "Germany",
+      "jurisdictionZh": "德国",
+      "referenceTimelineZh": "约 1-2 个月",
+      "matcherUrl": "https://www.szboran.cn/en/overseas-company-matcher/",
+      "serviceUrl": "https://www.szboran.cn/en/company/de/"
+    },
+    {
+      "code": "kr",
+      "iso": "KR",
+      "jurisdictionEn": "韩国",
+      "jurisdictionZh": "韩国",
+      "referenceTimelineZh": "请咨询顾问",
+      "matcherUrl": "https://www.szboran.cn/en/overseas-company-matcher/",
+      "serviceUrl": "https://www.szboran.cn/en/company/kr/"
+    },
+    {
+      "code": "nl",
+      "iso": "NL",
+      "jurisdictionEn": "Netherlands",
+      "jurisdictionZh": "荷兰",
+      "referenceTimelineZh": "请咨询顾问",
+      "matcherUrl": "https://www.szboran.cn/en/overseas-company-matcher/",
+      "serviceUrl": "https://www.szboran.cn/en/company/nl/"
+    },
+    {
+      "code": "cy",
+      "iso": "CY",
+      "jurisdictionEn": "塞浦路斯",
+      "jurisdictionZh": "塞浦路斯",
+      "referenceTimelineZh": "请咨询顾问",
+      "matcherUrl": "https://www.szboran.cn/en/overseas-company-matcher/",
+      "serviceUrl": "https://www.szboran.cn/en/company/cy/"
+    },
+    {
+      "code": "tr",
+      "iso": "TR",
+      "jurisdictionEn": "土耳其",
+      "jurisdictionZh": "土耳其",
+      "referenceTimelineZh": "请咨询顾问",
+      "matcherUrl": "https://www.szboran.cn/en/overseas-company-matcher/",
+      "serviceUrl": "https://www.szboran.cn/en/company/tr/"
+    },
+    {
+      "code": "pl",
+      "iso": "PL",
+      "jurisdictionEn": "Poland",
+      "jurisdictionZh": "波兰",
+      "referenceTimelineZh": "4-10 周",
+      "matcherUrl": "https://www.szboran.cn/en/overseas-company-matcher/",
+      "serviceUrl": "https://www.szboran.cn/en/company/pl/"
+    },
+    {
+      "code": "ro",
+      "iso": "RO",
+      "jurisdictionEn": "罗马尼亚",
+      "jurisdictionZh": "罗马尼亚",
+      "referenceTimelineZh": "请咨询顾问",
+      "matcherUrl": "https://www.szboran.cn/en/overseas-company-matcher/",
+      "serviceUrl": "https://www.szboran.cn/en/company/ro/"
+    },
+    {
+      "code": "us",
+      "iso": "US",
+      "jurisdictionEn": "United States",
+      "jurisdictionZh": "美国",
+      "referenceTimelineZh": "按州而定，约 5 个工作日起",
+      "matcherUrl": "https://www.szboran.cn/en/overseas-company-matcher/",
+      "serviceUrl": "https://www.szboran.cn/en/company/us/"
+    }
+  ]
+}

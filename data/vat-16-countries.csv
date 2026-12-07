@@ -1,0 +1,17 @@
+iso,countryEn,euMember,standardRate,filingCycle,referenceTimeline,serviceUrl
+UK,United Kingdom,False,20%,Quarterly (4/yr),3-4 weeks (subject to HMRC review),https://www.szboran.cn/en/vat/uk/
+DE,Germany,True,19%,Monthly + Annual,6-8 weeks (subject to German tax office review),https://www.szboran.cn/en/vat/de/
+FR,France,True,20%,Monthly,4-6 weeks (subject to French tax office review),https://www.szboran.cn/en/vat/fr/
+IT,Italy,True,22%,Quarterly,1-2 weeks (subject to Italian tax office review),https://www.szboran.cn/en/vat/it/
+ES,Spain,True,21%,Quarterly,6-10 weeks (subject to Spanish tax office review),https://www.szboran.cn/en/vat/es/
+PL,Poland,True,23%,Monthly,4-6 weeks (subject to Polish tax office review),https://www.szboran.cn/en/vat/pl/
+CZ,Czechia,True,21%,Monthly,4-6 weeks (subject to Czech tax office review),https://www.szboran.cn/en/vat/cz/
+IE,Ireland,True,23%,Bi-monthly,4-6 weeks (subject to Irish Revenue review),https://www.szboran.cn/en/vat/ie/
+AT,Austria,True,20%,Monthly / Quarterly,6-8 weeks (subject to Austrian tax office review),https://www.szboran.cn/en/vat/at/
+NL,Netherlands,True,21%,Quarterly,4-6 weeks (subject to Dutch tax office review),https://www.szboran.cn/en/vat/nl/
+SE,Sweden,True,25%,Quarterly,4-6 weeks (subject to Swedish Tax Agency review),https://www.szboran.cn/en/vat/se/
+AE,United Arab Emirates,False,5%,Quarterly,3-5 weeks (subject to FTA review),https://www.szboran.cn/en/vat/ae/
+SA,Saudi Arabia,False,15%,Quarterly,2-4 weeks (subject to ZATCA review),https://www.szboran.cn/en/vat/sa/
+JP,Japan,False,10%,Annual,4-6 weeks (subject to NTA review),https://www.szboran.cn/en/vat/jp/
+MX,Mexico,False,16%,Monthly,4-8 weeks (subject to SAT review),https://www.szboran.cn/en/vat/mx/
+AU,Australia,False,10%,Quarterly,2-4 weeks (subject to ATO review),https://www.szboran.cn/en/vat/au/

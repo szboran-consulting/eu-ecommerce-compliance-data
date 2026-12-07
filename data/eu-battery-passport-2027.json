@@ -1,0 +1,47 @@
+{
+  "dataset": "EU Digital Battery Passport 2027 Reference (Regulation (EU) 2023/1542)",
+  "version": "2026-12",
+  "legalBasis": "Regulation (EU) 2023/1542 Article 77 & Annex XIII",
+  "mandatoryEnforcementDate": "2027-02-18",
+  "mandatoryCategories": [
+    {
+      "id": "ev",
+      "name": "Electric Vehicle (EV) Traction Batteries",
+      "threshold": "All EV traction batteries placed on the EU market",
+      "passportRequired": true
+    },
+    {
+      "id": "lmt",
+      "name": "Light Means of Transport (LMT) Batteries",
+      "threshold": "All LMT batteries (e-bikes, e-scooters, pedelecs) regardless of Wh/kWh capacity",
+      "passportRequired": true
+    },
+    {
+      "id": "industrial_gt_2kwh",
+      "name": "Industrial Batteries > 2 kWh",
+      "threshold": "Capacity > 2 kWh (balcony solar ESS, residential energy storage, >2 kWh portable power stations, forklift/AGV packs)",
+      "passportRequired": true
+    }
+  ],
+  "exemptFromBatteryPassport": [
+    "Portable batteries (<= 5 kg consumer electronics, power banks, cordless tools) — still subject to CE, QR marking & national Battery EPR",
+    "SLI (Starting, Lighting and Ignition) automotive starter batteries — still subject to national Battery EPR",
+    "Industrial batteries <= 2 kWh — still subject to national Battery EPR"
+  ],
+  "technicalStandards": [
+    "DIN DKE SPEC 99100 (Requirements for data attributes of the battery passport)",
+    "CEN-CENELEC JTC 24 (EN 18216–EN 18223 Digital Product Passport system standards)",
+    "ISO/IEC 15459 (Unique item/batch identification)",
+    "ISO/IEC 18004 / GS1 Digital Link (QR code data carrier)"
+  ],
+  "annexXIII3TierAccess": {
+    "public": "Model identification, chemistry, capacity, carbon footprint class, recycling & safety instructions",
+    "legitimateInterest": "Recyclers, repairers & remanufacturers: disassembly manuals, spare parts, BMS cell-level SOH/diagnostic data",
+    "authorities": "Notified bodies, Market Surveillance Authorities & European Commission: full compliance test reports & conformity documentation"
+  },
+  "interactiveCheckerUrl": "https://www.szboran.cn/en/battery-passport-checker/",
+  "guideUrl": "https://www.szboran.cn/en/eu-battery-passport-2027/",
+  "mcpEndpoint": "https://www.szboran.cn/mcp",
+  "license": "MIT",
+  "disclaimer": "Informational compliance reference only; does not constitute formal legal, tax, or licensed attorney/CPA advice. All tax rates, registrations, filings, and timelines remain subject to official government and marketplace review."
+}
