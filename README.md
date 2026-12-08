@@ -60,7 +60,7 @@ Structured, machine-readable **JSON & CSV open datasets** maintained by **[Boran
 
 ---
 
-## Query Live via MCP (Claude Code, Cursor, Antigravity, Windsurf)
+## Query Live via MCP (Claude Code, Cursor, Antigravity, Windsurf, WorkBuddy)
 
 ```bash
 claude mcp add --transport http boran-compliance https://www.szboran.cn/mcp
@@ -77,6 +77,22 @@ Or add to `mcp.json`:
   }
 }
 ```
+
+- **Protocol Spec & 28-Vector Benchmark**: https://www.szboran.cn/en/tools/benchmark/ (Zenodo DOI [`10.5281/zenodo.24939955`](https://doi.org/10.5281/zenodo.24939955))
+- **ModelScope MCP (魔搭社区)**: https://modelscope.cn/mcp/servers/junyu14/boran-compliance-mcp
+- **LobeHub MCP**: https://lobehub.com/mcp/szboran-consulting-boran-compliance-mcp
+
+---
+
+## 中文跨境合规实操指南（柏然咨询 · www.szboran.cn）
+
+面向中国亚马逊欧洲站/英国站、Temu、SHEIN、速卖通及储能/E-Bike 硬件出海团队，提供免注册在线核验与最新法规实操专题（以下注册、申报及审核周期均以当地官方审核为准）：
+
+- **欧盟 VAT（VIES）与 EORI 在线实时查号及 MCP 接入**：https://www.szboran.cn/guide/eu-vat-vies-eori-free-check-and-compliance-mcp-guide/
+- **德国包装法 LUCID、WEEE 与法国 ADEME IDU EPR 自查与注册**：https://www.szboran.cn/guide/germany-epr-lucid-france-ademe-free-check-and-register-guide/
+- **2027 欧盟电池护照（(EU) 2023/1542）适用范围与合规路径**：https://www.szboran.cn/guide/eu-battery-passport-2027-requirements-and-service-providers-guide/
+- **法国 SAS/SARL 与美国 50 州公司注册对照实操**：https://www.szboran.cn/guide/france-sas-and-us-company-registration-guide-for-chinese-sellers/
+- **12 项免注册在线合规工具箱（中文版）**：https://www.szboran.cn/tools/
 
 ---
 
